@@ -1,0 +1,8 @@
+# prometheus.yml
+global:
+  scrape_interval: 10s
+
+scrape_configs:
+  - job_name: "go-app"
+    static_configs:
+      - targets: ["go-app:8080"]   # <-- service name, NOT localhost

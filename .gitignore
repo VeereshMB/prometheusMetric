@@ -1,0 +1,13 @@
+# Binaries
+*.exe
+*.out
+__debug_bin*
+
+# Go
+vendor/
+
+# Docker
+.env
+
+# OS
+.DS_Store
